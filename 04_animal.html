@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>生肖排序</title>
+  </head>
+  <body>
+    <script>
+      const animal = ["鼠", "雞", "猴", "龍", "馬"];
+      const order = [
+        "鼠",
+        "牛",
+        "虎",
+        "兔",
+        "龍",
+        "蛇",
+        "馬",
+        "羊",
+        "猴",
+        "雞",
+        "狗",
+        "豬",
+      ];
+
+      animal.sort((a, b) => order.indexOf(a) - order.indexOf(b));
+      console.log('["鼠", "雞", "猴", "龍", "馬"]排序後如下');
+      console.log(animal);
+    </script>
+  </body>
+</html>
